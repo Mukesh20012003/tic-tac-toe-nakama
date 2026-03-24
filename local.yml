@@ -1,0 +1,14 @@
+name: tic-tac-toe
+
+logger:
+  level: "DEBUG"
+
+runtime:
+  js_entrypoint: "index.js"
+
+console:
+  username: "admin"
+  password: "password"
+
+session:
+  token_expiry_sec: 7200

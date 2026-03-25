@@ -25,6 +25,7 @@ declare namespace nkruntime {
     matchCreate(moduleName: string, params?: {[key: string]: any}): string;
     matchGet(id: string): Match;
     matchSignal(id: string, data: string): string;
+    matchList(limit: number, authoritative?: boolean, label?: string | null, minSize?: number, maxSize?: number, query?: string): Match[];
     notificationSend(userId: string, subject: string, content: {[key: string]: any}, code: number, senderId?: string, persistent?: boolean): void;
     notificationsSend(notifications: NotificationRequest[]): void;
     storageWrite(writes: StorageWriteRequest[]): StorageObjectAck[];
